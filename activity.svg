@@ -8,52 +8,52 @@
 </defs>
 <rect x="0.5" y="0.5" width="899" height="365" rx="12" fill="#0d1117" stroke="url(#shellEdge-bfe5903f)"/>
 <text x="24" y="30" font-size="18" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">GitHub Activity</text>
-<text x="24" y="48" font-size="12" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Public contributions · trailing 12 months · updated Dec 11, 2026</text>
+<text x="24" y="48" font-size="12" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Public contributions · trailing 12 months · updated Dec 12, 2026</text>
 <g transform="translate(0,56)"><g transform="translate(24.0,10.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#58a6ff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1,603</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Commits</text></g>
 <g transform="translate(311.3,10.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#a371f7" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">282</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Pull Requests</text></g>
 <g transform="translate(598.7,10.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#3fb950" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">48</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Repos Contributed</text></g>
-<g transform="translate(24.0,82.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#f78166" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">70</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Pace+ (30d vs year)</text></g>
-<g transform="translate(311.3,82.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#e3b341" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">5</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Hitting Streak (days)</text></g>
+<g transform="translate(24.0,82.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#f78166" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">66</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Pace+ (30d vs year)</text></g>
+<g transform="translate(311.3,82.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#e3b341" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">6</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Hitting Streak (days)</text></g>
 <g transform="translate(598.7,82.0)"><rect width="277.3" height="62" rx="8" fill="#161b22" stroke="#30363d"/><text x="138.7" y="29.8" font-size="20" font-weight="700" fill="#f778ba" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">105</text><text x="138.7" y="47.7" font-size="10.5" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Career Best (days)</text></g>
 <text x="24.0" y="172.0" font-size="13" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Last 30 days</text>
-<text x="876.0" y="172.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">232 contributions · 7.7/day</text>
+<text x="876.0" y="172.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">214 contributions · 7.1/day</text>
 <line x1="54.0" y1="186.0" x2="876.0" y2="186.0" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" opacity="0.8"/><text x="48.0" y="189.5" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">29</text>
 <line x1="54.0" y1="231.0" x2="876.0" y2="231.0" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" opacity="0.8"/><text x="48.0" y="234.5" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">14</text>
 <line x1="54.0" y1="276.0" x2="876.0" y2="276.0" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" opacity="0.8"/><text x="48.0" y="279.5" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">0</text>
-<rect x="56.5" y="204.6" width="22.4" height="71.4" rx="3" fill="#58a6ff" opacity="0.87"/>
-<rect x="83.9" y="238.8" width="22.4" height="37.2" rx="3" fill="#58a6ff" opacity="0.62"/>
-<rect x="111.3" y="251.2" width="22.4" height="24.8" rx="3" fill="#58a6ff" opacity="0.53"/>
-<rect x="138.7" y="238.8" width="22.4" height="37.2" rx="3" fill="#58a6ff" opacity="0.62"/>
-<rect x="166.1" y="213.9" width="22.4" height="62.1" rx="3" fill="#58a6ff" opacity="0.80"/>
-<rect x="193.5" y="189.1" width="22.4" height="86.9" rx="3" fill="#58a6ff" opacity="0.98"/>
-<rect x="220.9" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
-<rect x="248.3" y="257.4" width="22.4" height="18.6" rx="3" fill="#58a6ff" opacity="0.48"/>
-<rect x="275.7" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
-<rect x="303.1" y="272.9" width="22.4" height="3.1" rx="3" fill="#58a6ff" opacity="0.37"/>
-<rect x="330.5" y="269.8" width="22.4" height="6.2" rx="3" fill="#58a6ff" opacity="0.39"/>
-<rect x="357.9" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
-<rect x="385.3" y="266.7" width="22.4" height="9.3" rx="3" fill="#58a6ff" opacity="0.42"/>
-<rect x="412.7" y="269.8" width="22.4" height="6.2" rx="3" fill="#58a6ff" opacity="0.39"/>
-<rect x="440.1" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
+<rect x="56.5" y="238.8" width="22.4" height="37.2" rx="3" fill="#58a6ff" opacity="0.62"/>
+<rect x="83.9" y="251.2" width="22.4" height="24.8" rx="3" fill="#58a6ff" opacity="0.53"/>
+<rect x="111.3" y="238.8" width="22.4" height="37.2" rx="3" fill="#58a6ff" opacity="0.62"/>
+<rect x="138.7" y="213.9" width="22.4" height="62.1" rx="3" fill="#58a6ff" opacity="0.80"/>
+<rect x="166.1" y="189.1" width="22.4" height="86.9" rx="3" fill="#58a6ff" opacity="0.98"/>
+<rect x="193.5" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
+<rect x="220.9" y="257.4" width="22.4" height="18.6" rx="3" fill="#58a6ff" opacity="0.48"/>
+<rect x="248.3" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
+<rect x="275.7" y="272.9" width="22.4" height="3.1" rx="3" fill="#58a6ff" opacity="0.37"/>
+<rect x="303.1" y="269.8" width="22.4" height="6.2" rx="3" fill="#58a6ff" opacity="0.39"/>
+<rect x="330.5" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
+<rect x="357.9" y="266.7" width="22.4" height="9.3" rx="3" fill="#58a6ff" opacity="0.42"/>
+<rect x="385.3" y="269.8" width="22.4" height="6.2" rx="3" fill="#58a6ff" opacity="0.39"/>
+<rect x="412.7" y="263.6" width="22.4" height="12.4" rx="3" fill="#58a6ff" opacity="0.44"/>
+<rect x="440.1" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
 <rect x="467.5" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
 <rect x="494.9" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
-<rect x="522.3" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
-<rect x="549.7" y="186.0" width="22.4" height="90.0" rx="3" fill="#58a6ff" opacity="1.00"/>
-<rect x="577.1" y="272.9" width="22.4" height="3.1" rx="3" fill="#58a6ff" opacity="0.37"/>
-<rect x="604.5" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
-<rect x="631.9" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
-<rect x="659.3" y="257.4" width="22.4" height="18.6" rx="3" fill="#58a6ff" opacity="0.48"/>
+<rect x="522.3" y="186.0" width="22.4" height="90.0" rx="3" fill="#58a6ff" opacity="1.00"/>
+<rect x="549.7" y="272.9" width="22.4" height="3.1" rx="3" fill="#58a6ff" opacity="0.37"/>
+<rect x="577.1" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
+<rect x="604.5" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
+<rect x="631.9" y="257.4" width="22.4" height="18.6" rx="3" fill="#58a6ff" opacity="0.48"/>
+<rect x="659.3" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
 <rect x="686.7" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
-<rect x="714.1" y="275.0" width="22.4" height="1.0" rx="3" fill="#21262d" opacity="0.25"/>
+<rect x="714.1" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
 <rect x="741.5" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
-<rect x="768.9" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
-<rect x="796.3" y="195.3" width="22.4" height="80.7" rx="3" fill="#58a6ff" opacity="0.93"/>
-<rect x="823.7" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
-<rect x="851.1" y="226.3" width="22.4" height="49.7" rx="3" fill="#58a6ff" opacity="0.71"/>
-<polyline points="67.7,204.6 95.1,221.7 122.5,231.5 149.9,233.3 177.3,229.4 204.7,222.7 232.1,228.1 259.5,235.7 286.9,239.2 314.3,242.3 341.7,246.7 369.1,253.8 396.5,264.9 423.9,266.2 451.3,267.1 478.7,268.9 506.1,269.3 533.5,270.2 560.9,259.2 588.3,260.0 615.7,260.9 643.1,260.5 670.5,257.8 697.9,257.8 725.3,257.8 752.7,268.5 780.1,266.7 807.5,255.2 834.9,255.2 862.3,250.7" fill="none" stroke="#e3b341" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="768.9" y="195.3" width="22.4" height="80.7" rx="3" fill="#58a6ff" opacity="0.93"/>
+<rect x="796.3" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
+<rect x="823.7" y="226.3" width="22.4" height="49.7" rx="3" fill="#58a6ff" opacity="0.71"/>
+<rect x="851.1" y="260.5" width="22.4" height="15.5" rx="3" fill="#58a6ff" opacity="0.46"/>
+<polyline points="67.7,238.8 95.1,245.0 122.5,242.9 149.9,235.7 177.3,226.3 204.7,232.0 232.1,235.7 259.5,239.2 286.9,242.3 314.3,246.7 341.7,253.8 369.1,264.9 396.5,266.2 423.9,267.1 451.3,268.9 478.7,269.3 506.1,270.2 533.5,259.2 560.9,260.0 588.3,260.9 615.7,260.5 643.1,257.8 670.5,257.8 697.9,257.8 725.3,268.5 752.7,266.7 780.1,255.2 807.5,255.2 834.9,250.7 862.3,248.5" fill="none" stroke="#e3b341" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="54.0" y1="276.0" x2="876.0" y2="276.0" stroke="#30363d" stroke-width="1"/>
-<text x="67.7" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 12</text>
-<text x="451.3" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 26</text>
-<text x="862.3" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 11</text>
+<text x="67.7" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 13</text>
+<text x="451.3" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 27</text>
+<text x="862.3" y="290.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 12</text>
 <text x="876.0" y="302.0" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">— 7-day avg</text></g>
 </svg>
