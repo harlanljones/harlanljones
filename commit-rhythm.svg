@@ -8,76 +8,78 @@
 </defs>
 <rect x="0.5" y="0.5" width="899" height="547" rx="12" fill="#0d1117" stroke="url(#shellEdge-1b5d0a51)"/>
 <text x="24" y="30" font-size="18" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Languages &amp; Commit Rhythm</text>
-<text x="24" y="48" font-size="12" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Every repo I own, all branches · 3,337 commits in the last 12 months · Lang+ in Glossary</text>
+<text x="24" y="48" font-size="12" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Every repo I own, all branches · 3,369 commits in the last 12 months · Lang+ in Glossary</text>
 <g transform="translate(0,56)"><text x="24.0" y="22.0" font-size="13" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Top Languages</text>
 <text x="386.0" y="22.0" font-size="9" font-weight="700" letter-spacing="1.2" text-anchor="end" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">SHARE</text>
 <text x="436.0" y="22.0" font-size="9" font-weight="700" letter-spacing="1.2" text-anchor="end" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">LANG+</text>
-<text x="24.0" y="49.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript</text><rect x="129.0" y="40.0" width="201.0" height="9" rx="3" fill="#3178C6"/><text x="386.0" y="49.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">32%</text><text x="436.0" y="49.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">97</text>
-<text x="24.0" y="75.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Python</text><rect x="129.0" y="66.0" width="176.8" height="9" rx="3" fill="#3572A5"/><text x="386.0" y="75.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">28%</text><text x="436.0" y="75.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">98</text>
-<text x="24.0" y="101.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">CSS</text><rect x="129.0" y="92.0" width="69.6" height="9" rx="3" fill="#704fa2"/><text x="386.0" y="101.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">11%</text><text x="436.0" y="101.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">99</text>
-<text x="24.0" y="127.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML</text><rect x="129.0" y="118.0" width="62.4" height="9" rx="3" fill="#e34c26"/><text x="386.0" y="127.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">10%</text><text x="436.0" y="127.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">100</text>
+<text x="24.0" y="49.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript</text><rect x="129.0" y="40.0" width="201.0" height="9" rx="3" fill="#3178C6"/><text x="386.0" y="49.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">32%</text><text x="436.0" y="49.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">96</text>
+<text x="24.0" y="75.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Python</text><rect x="129.0" y="66.0" width="181.0" height="9" rx="3" fill="#3572A5"/><text x="386.0" y="75.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">29%</text><text x="436.0" y="75.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">189</text>
+<text x="24.0" y="101.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">CSS</text><rect x="129.0" y="92.0" width="69.6" height="9" rx="3" fill="#704fa2"/><text x="386.0" y="101.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">11%</text><text x="436.0" y="101.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">97</text>
+<text x="24.0" y="127.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML</text><rect x="129.0" y="118.0" width="62.4" height="9" rx="3" fill="#e34c26"/><text x="386.0" y="127.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">10%</text><text x="436.0" y="127.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">98</text>
 <text x="24.0" y="153.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">JavaScript</text><rect x="129.0" y="144.0" width="56.2" height="9" rx="3" fill="#f1e05a"/><text x="386.0" y="153.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">9%</text><text x="436.0" y="153.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8</text>
 <text x="24.0" y="179.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Astro</text><rect x="129.0" y="170.0" width="30.4" height="9" rx="3" fill="#ff5a03"/><text x="386.0" y="179.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">5%</text><text x="436.0" y="179.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">13</text>
-<text x="24.0" y="205.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Shell</text><rect x="129.0" y="196.0" width="29.3" height="9" rx="3" fill="#89e051"/><text x="386.0" y="205.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">5%</text><text x="436.0" y="205.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">105</text>
+<text x="24.0" y="205.0" font-size="12" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Shell</text><rect x="129.0" y="196.0" width="29.3" height="9" rx="3" fill="#89e051"/><text x="386.0" y="205.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">5%</text><text x="436.0" y="205.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">99</text>
 <text x="464.0" y="22.0" font-size="13" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Commits by Hour (Pacific)</text>
-<rect x="466.5" y="87.0" width="12.2" height="23.0" rx="2" fill="#58a6ff"/>
+<rect x="466.5" y="86.3" width="12.2" height="23.7" rx="2" fill="#58a6ff"/>
 <text x="472.6" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">12a</text>
-<rect x="483.7" y="95.4" width="12.2" height="14.6" rx="2" fill="#58a6ff"/>
-<rect x="500.8" y="100.6" width="12.2" height="9.4" rx="2" fill="#58a6ff"/>
-<rect x="518.0" y="101.8" width="12.2" height="8.2" rx="2" fill="#58a6ff"/>
-<rect x="535.2" y="101.1" width="12.2" height="8.9" rx="2" fill="#58a6ff"/>
+<rect x="483.7" y="95.6" width="12.2" height="14.4" rx="2" fill="#58a6ff"/>
+<rect x="500.8" y="100.7" width="12.2" height="9.3" rx="2" fill="#58a6ff"/>
+<rect x="518.0" y="101.9" width="12.2" height="8.1" rx="2" fill="#58a6ff"/>
+<rect x="535.2" y="101.2" width="12.2" height="8.8" rx="2" fill="#58a6ff"/>
 <text x="541.2" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">4a</text>
-<rect x="552.3" y="107.5" width="12.2" height="2.5" rx="2" fill="#58a6ff"/>
+<rect x="552.3" y="107.6" width="12.2" height="2.4" rx="2" fill="#58a6ff"/>
 <rect x="569.5" y="108.0" width="12.2" height="2.0" rx="2" fill="#58a6ff"/>
 <rect x="586.7" y="108.0" width="12.2" height="2.0" rx="2" fill="#58a6ff"/>
-<rect x="603.8" y="103.3" width="12.2" height="6.7" rx="2" fill="#58a6ff"/>
+<rect x="603.8" y="103.4" width="12.2" height="6.6" rx="2" fill="#58a6ff"/>
 <text x="609.9" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8a</text>
-<rect x="621.0" y="98.1" width="12.2" height="11.9" rx="2" fill="#58a6ff"/>
-<rect x="638.2" y="67.9" width="12.2" height="42.1" rx="2" fill="#58a6ff"/>
-<rect x="655.3" y="52.8" width="12.2" height="57.2" rx="2" fill="#58a6ff"/>
-<rect x="672.5" y="39.2" width="12.2" height="70.8" rx="2" fill="#58a6ff"/>
+<rect x="621.0" y="98.3" width="12.2" height="11.7" rx="2" fill="#58a6ff"/>
+<rect x="638.2" y="68.5" width="12.2" height="41.5" rx="2" fill="#58a6ff"/>
+<rect x="655.3" y="53.6" width="12.2" height="56.4" rx="2" fill="#58a6ff"/>
+<rect x="672.5" y="40.2" width="12.2" height="69.8" rx="2" fill="#58a6ff"/>
 <text x="678.6" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">12p</text>
-<rect x="689.7" y="36.0" width="12.2" height="74.0" rx="2" fill="#58a6ff"/>
+<rect x="689.7" y="36.2" width="12.2" height="73.8" rx="2" fill="#58a6ff"/>
 <rect x="706.8" y="36.0" width="12.2" height="74.0" rx="2" fill="#58a6ff"/>
-<rect x="724.0" y="54.3" width="12.2" height="55.7" rx="2" fill="#58a6ff"/>
-<rect x="741.2" y="63.0" width="12.2" height="47.0" rx="2" fill="#58a6ff"/>
+<rect x="724.0" y="54.1" width="12.2" height="55.9" rx="2" fill="#58a6ff"/>
+<rect x="741.2" y="63.4" width="12.2" height="46.6" rx="2" fill="#58a6ff"/>
 <text x="747.3" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">4p</text>
-<rect x="758.3" y="62.2" width="12.2" height="47.8" rx="2" fill="#58a6ff"/>
-<rect x="775.5" y="57.8" width="12.2" height="52.2" rx="2" fill="#58a6ff"/>
-<rect x="792.7" y="77.6" width="12.2" height="32.4" rx="2" fill="#58a6ff"/>
-<rect x="809.8" y="63.0" width="12.2" height="47.0" rx="2" fill="#58a6ff"/>
+<rect x="758.3" y="62.6" width="12.2" height="47.4" rx="2" fill="#58a6ff"/>
+<rect x="775.5" y="58.2" width="12.2" height="51.8" rx="2" fill="#58a6ff"/>
+<rect x="792.7" y="76.5" width="12.2" height="33.5" rx="2" fill="#58a6ff"/>
+<rect x="809.8" y="63.4" width="12.2" height="46.6" rx="2" fill="#58a6ff"/>
 <text x="815.9" y="124.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8p</text>
-<rect x="827.0" y="73.4" width="12.2" height="36.6" rx="2" fill="#58a6ff"/>
-<rect x="844.2" y="67.9" width="12.2" height="42.1" rx="2" fill="#58a6ff"/>
+<rect x="827.0" y="73.6" width="12.2" height="36.4" rx="2" fill="#58a6ff"/>
+<rect x="844.2" y="67.7" width="12.2" height="42.3" rx="2" fill="#58a6ff"/>
 <rect x="861.3" y="58.0" width="12.2" height="52.0" rx="2" fill="#58a6ff"/>
 <line x1="464.0" y1="110.0" x2="876.0" y2="110.0" stroke="#30363d" stroke-width="1"/>
 <text x="464.0" y="150.0" font-size="13" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Commits by Weekday (Pacific)</text>
 <rect x="479.4" y="175.7" width="28.0" height="62.3" rx="2" fill="#a371f7"/><text x="493.4" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Sun</text>
 <rect x="538.3" y="164.0" width="28.0" height="74.0" rx="2" fill="#a371f7"/><text x="552.3" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Mon</text>
 <rect x="597.1" y="174.6" width="28.0" height="63.4" rx="2" fill="#a371f7"/><text x="611.1" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Tue</text>
-<rect x="656.0" y="199.4" width="28.0" height="38.6" rx="2" fill="#a371f7"/><text x="670.0" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Wed</text>
-<rect x="714.9" y="173.0" width="28.0" height="65.0" rx="2" fill="#a371f7"/><text x="728.9" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Thu</text>
-<rect x="773.7" y="176.4" width="28.0" height="61.6" rx="2" fill="#a371f7"/><text x="787.7" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fri</text>
+<rect x="656.0" y="199.5" width="28.0" height="38.5" rx="2" fill="#a371f7"/><text x="670.0" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Wed</text>
+<rect x="714.9" y="169.5" width="28.0" height="68.5" rx="2" fill="#a371f7"/><text x="728.9" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Thu</text>
+<rect x="773.7" y="175.9" width="28.0" height="62.1" rx="2" fill="#a371f7"/><text x="787.7" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fri</text>
 <rect x="832.6" y="213.4" width="28.0" height="24.6" rx="2" fill="#a371f7"/><text x="846.6" y="252.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Sat</text>
 <line x1="464.0" y1="238.0" x2="876.0" y2="238.0" stroke="#30363d" stroke-width="1"/>
 <text x="24.0" y="288.0" font-size="13" font-weight="700" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Language activity · ranked by Lang+ · last 30 days</text>
-<text x="876.0" y="288.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">shared scale · tallest bar = 4/day</text>
-<circle cx="28.0" cy="315.0" r="4" fill="#dea584"/><text x="37.0" y="319.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Rust</text><line x1="128.0" y1="328.0" x2="720.0" y2="328.0" stroke="#30363d" stroke-width="1"/>
-<rect x="406.3" y="302.0" width="15.7" height="26.0" rx="2" fill="#dea584"/>
-<text x="798.0" y="319.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">4 commits</text><text x="876.0" y="319.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 216</text>
-<circle cx="28.0" cy="349.0" r="4" fill="#44a51c"/><text x="37.0" y="353.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">QML</text><line x1="128.0" y1="362.0" x2="720.0" y2="362.0" stroke="#30363d" stroke-width="1"/>
-<rect x="366.8" y="355.5" width="15.7" height="6.5" rx="2" fill="#44a51c"/>
-<text x="798.0" y="353.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="353.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 139</text>
-<circle cx="28.0" cy="383.0" r="4" fill="#3e3eff"/><text x="37.0" y="387.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lua</text><line x1="128.0" y1="396.0" x2="720.0" y2="396.0" stroke="#30363d" stroke-width="1"/>
-<rect x="169.5" y="389.5" width="15.7" height="6.5" rx="2" fill="#3e3eff"/>
-<text x="798.0" y="387.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="387.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 121</text>
-<circle cx="28.0" cy="417.0" r="4" fill="#89e051"/><text x="37.0" y="421.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Shell</text><line x1="128.0" y1="430.0" x2="720.0" y2="430.0" stroke="#30363d" stroke-width="1"/>
-<rect x="406.3" y="423.5" width="15.7" height="6.5" rx="2" fill="#89e051"/>
-<text x="798.0" y="421.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="421.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 105</text>
-<circle cx="28.0" cy="451.0" r="4" fill="#e34c26"/><text x="37.0" y="455.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML</text><line x1="128.0" y1="464.0" x2="720.0" y2="464.0" stroke="#30363d" stroke-width="1"/>
-<rect x="366.8" y="457.5" width="15.7" height="6.5" rx="2" fill="#e34c26"/>
-<text x="798.0" y="455.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="455.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 100</text>
-<text x="128.0" y="478.0" font-size="9" fill="#8b949e" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 25</text>
-<text x="433.9" y="478.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 10</text>
-<text x="720.0" y="478.0" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 24</text></g>
+<text x="876.0" y="288.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">shared scale · tallest bar = 19/day</text>
+<circle cx="28.0" cy="315.0" r="4" fill="#3572A5"/><text x="37.0" y="319.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Python</text><line x1="128.0" y1="328.0" x2="720.0" y2="328.0" stroke="#30363d" stroke-width="1"/>
+<rect x="347.1" y="326.0" width="15.7" height="2.0" rx="2" fill="#3572A5"/>
+<rect x="682.5" y="302.0" width="15.7" height="26.0" rx="2" fill="#3572A5"/>
+<rect x="702.3" y="323.9" width="15.7" height="4.1" rx="2" fill="#3572A5"/>
+<text x="798.0" y="319.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">23 commits</text><text x="876.0" y="319.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 189</text>
+<circle cx="28.0" cy="349.0" r="4" fill="#dea584"/><text x="37.0" y="353.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Rust</text><line x1="128.0" y1="362.0" x2="720.0" y2="362.0" stroke="#30363d" stroke-width="1"/>
+<rect x="386.5" y="356.5" width="15.7" height="5.5" rx="2" fill="#dea584"/>
+<text x="798.0" y="353.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">4 commits</text><text x="876.0" y="353.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 130</text>
+<circle cx="28.0" cy="383.0" r="4" fill="#44a51c"/><text x="37.0" y="387.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">QML</text><line x1="128.0" y1="396.0" x2="720.0" y2="396.0" stroke="#30363d" stroke-width="1"/>
+<rect x="347.1" y="394.0" width="15.7" height="2.0" rx="2" fill="#44a51c"/>
+<text x="798.0" y="387.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="387.0" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 110</text>
+<circle cx="28.0" cy="417.0" r="4" fill="#3e3eff"/><text x="37.0" y="421.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lua</text><line x1="128.0" y1="430.0" x2="720.0" y2="430.0" stroke="#30363d" stroke-width="1"/>
+<rect x="149.7" y="428.0" width="15.7" height="2.0" rx="2" fill="#3e3eff"/>
+<text x="798.0" y="421.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="421.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 104</text>
+<circle cx="28.0" cy="451.0" r="4" fill="#89e051"/><text x="37.0" y="455.0" font-size="11.5" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Shell</text><line x1="128.0" y1="464.0" x2="720.0" y2="464.0" stroke="#30363d" stroke-width="1"/>
+<rect x="386.5" y="462.0" width="15.7" height="2.0" rx="2" fill="#89e051"/>
+<text x="798.0" y="455.0" font-size="11" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1 commit</text><text x="876.0" y="455.0" font-size="11.5" font-weight="700" fill="#c9d1d9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Lang+ 99</text>
+<text x="128.0" y="478.0" font-size="9" fill="#8b949e" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Nov 26</text>
+<text x="433.9" y="478.0" font-size="9" fill="#8b949e" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 11</text>
+<text x="720.0" y="478.0" font-size="9" fill="#8b949e" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dec 25</text></g>
 </svg>
